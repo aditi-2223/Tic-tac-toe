@@ -1,0 +1,104 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    background-color: #272635;
+    color: #b1e5f2;
+    text-align: center;
+}
+
+.container
+{
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.game
+/* vmin - is 1% smaller dimension of vh
+gap - is used to create some space between the boxes
+flex-wrap: wrap; is used to move the item into next line, if there isn't enough space in the same line
+justify-content - moves the items from left-right axis(main axis)
+align-items - moves items from top-bottom axis(cross axis)
+box-shadow: horizontal vertical blur spread color;
+*/
+{
+    height: 65vmin;
+    width: 65vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box
+{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1.5rem;
+    border: none;
+    font-size: 5vmin;
+    font-family: 'Times New Roman', Times, serif;
+    color: #E6E8E6;
+    font-weight: 600;
+    background-color: #6B7F82;
+}
+
+#reset-btn
+{
+    padding: 0.8rem;
+    background-color: #E8F1F2;
+    border-radius: 1rem;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.3rem;
+}
+
+#new-btn
+{
+    padding: 0.8rem;
+    background-color: #E8F1F2;
+    border-radius: 1rem;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.3rem;
+}
+
+#msg
+{
+    font-size: 4vmin;
+}
+
+.msg-container
+{
+    height: 100vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+
+}
+
+.hide
+{
+    display: none;
+}
+
+.hide2{
+    display: none;
+}
+
+#tie
+{
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
